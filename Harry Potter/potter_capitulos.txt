@@ -1,7 +1,7 @@
-1	Harry Potter y la piedra filosofal
-2	Harry Potter y la cámara secreta
-3	Harry Potter y el prisionero de Azkaban
-4 Harry Potter y el cáliz de fuego
-5  Harry Potter y la Orden del Fénix
-6  Harry Poter y el misterio del príncipe
-7  Harry Potter y las relíquias de la Muerte
+Harry Potter y la piedra filosofal
+Harry Potter y la cámara secreta
+Harry Potter y el prisionero de Azkaban
+Harry Potter y el cáliz de fuego
+Harry Potter y la Orden del Fénix
+Harry Poter y el misterio del príncipe
+Harry Potter y las relíquias de la Muerte
